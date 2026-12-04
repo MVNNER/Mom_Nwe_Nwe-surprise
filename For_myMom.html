@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Mom Nwe Nwe ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Noto Sans Myanmar', sans-serif;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #1c1235, #44265f, #211638);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Background stars */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#d9b8ff 1px, transparent 1px);
+    background-size: 70px 70px, 110px 110px;
+    background-position: 0 0, 35px 35px;
+    opacity: 0.4;
+}
+
+/* Main container */
+
+.container {
+    position: relative;
+    z-index: 1;
+    padding: 25px 15px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Heading */
+
+h1 {
+    color: #f5cfff;
+    font-size: 30px;
+    margin-top: 35px;
+    text-shadow: 0 0 15px #e6aaff;
+}
+
+.subtitle {
+    color: #e7d4ff;
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* Gift box */
+
+#gift {
+    font-size: 110px;
+    margin-top: 100px;
+    cursor: pointer;
+    display: inline-block;
+    animation: bounce 1.5s infinite;
+    transition: 0.3s;
+}
+
+#gift:hover {
+    transform: scale(1.15);
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Open button */
+
+.open-text {
+    color: #f5d9ff;
+    font-size: 15px;
+}
+
+/* Letter */
+
+#letter {
+    display: none;
+    animation: fadeIn 2s;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Message card */
+
+.message-card {
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 600px;
+    line-height: 2.2;
+    box-shadow: 0 0 20px rgba(220,160,255,0.15);
+}
+
+#message {
+    color: #fff0ff;
+    font-size: 16px;
+    white-space: pre-line;
+    min-height: 180px;
+    text-align: left;
+}
+
+/* Slideshow */
+
+#slideshow {
+    width: 90%;
+    max-width: 400px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 3px solid #e8baff;
+    box-shadow: 0 0 25px #c68aff;
+    margin: 20px 0;
+    background: rgba(255,255,255,0.1);
+}
+
+/* Slideshow controls */
+
+.slide-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 10px 0 25px;
+}
+
+.slide-controls button {
+    background: #a66bd1;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Gallery */
+
+h2 {
+    color: #f2caff;
+    margin-top: 40px;
+    font-size: 21px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #d9a8ff;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px pink;
+}
+
+/* Flowers */
+
+.flower {
+    position: fixed;
+    top: -30px;
+    z-index: 5;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Footer */
+
+.footer {
+    color: #e5c9ff;
+    margin: 40px 0 20px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* Music button */
+
+.music-btn {
+    background: #a66bd1;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 15px;
+    font-family: inherit;
+}
+
+@media (min-width: 768px) {
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .gallery img {
+        height: 210px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+    <!-- Heading -->
+
+    <h1>🎂 ပျော်ရွှင်စရာ မွေးနေ့ပါ အမေ Nwe Nwe ❤️</h1>
+
+    <p class="subtitle">
+        အမေအတွက် ချစ်ခြင်းမေတ္တာတွေနဲ့ ဖန်တီးထားတဲ့ လက်ဆောင်လေး 🌷
+    </p>
+
+    <!-- Gift -->
+
+    <div id="gift" onclick="openGift()">
+        🎁
+    </div>
+
+    <p class="open-text" id="openText">
+        လက်ဆောင်လေးကို နှိပ်ပြီး ဖွင့်ကြည့်ပါနော် ✨
+    </p>
+
+    <!-- Main Letter -->
+
+    <div id="letter">
+
+        <h2>🌸 အမေအတွက် မွေးနေ့ဆုတောင်း 🌸</h2>
+
+        <div class="message-card">
+            <div id="message"></div>
+        </div>
+
+        <!-- Slideshow -->
+
+        <h2>📸 အမှတ်တရ ပုံရိပ်လေးများ</h2>
+
+        <img id="slideshow"
+             src="photo_2026-12-04_08-19-56.jpg"
+             alt="အမေရဲ့ အမှတ်တရပုံ">
+
+        <div class="slide-controls">
+            <button onclick="previousSlide()">❮ နောက်တစ်ပုံ</button>
+            <button onclick="nextSlide()">ရှေ့တစ်ပုံ ❯</button>
+        </div>
+
+        <!-- Gallery -->
+
+        <h2>💜 အမှတ်တရ ဓာတ်ပုံများ 💜</h2>
+
+        <div class="gallery">
+
+            <img src="photo_2026-12-04_08-19-56.jpg" alt="Memory 1">
+            <img src="photo_2026-12-04_08-19-58.jpg" alt="Memory 2">
+            <img src="photo_2026-12-04_08-20-00.jpg" alt="Memory 3">
+            <img src="photo_2026-12-04_08-20-02.jpg" alt="Memory 4">
+            <img src="photo_2026-12-04_08-20-04.jpg" alt="Memory 5">
+            <img src="photo_2026-12-04_08-20-05.jpg" alt="Memory 6">
+            <img src="photo_2026-12-04_08-20-07.jpg" alt="Memory 7">
+            <img src="photo_2026-12-04_08-20-08.jpg" alt="Memory 8">
+            <img src="photo_2026-12-04_08-20-10.jpg" alt="Memory 9">
+            <img src="photo_2026-12-04_08-20-11.jpg" alt="Memory 10">
+
+        </div>
+
+        <!-- Music -->
+
+        <button class="music-btn" onclick="toggleMusic()" id="musicBtn">
+            🎵 သီချင်းဖွင့်ရန်
+        </button>
+
+        <div class="footer">
+            အမေအတွက် ချစ်ခြင်းမေတ္တာတွေနဲ့ ဖန်တီးထားပါတယ် ❤️
+            <p>အမြဲတမ်း ပျော်ရွှင်ကျန်းမာနေပါစေ အမေ 🌷</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Background Music -->
+
+<audio id="music" loop>
+    <source src="🎂_HAPPY_BIRTHDAY_TO_YOU!_🎉_Nhạc_Chúc_Mừng_Sinh_Nhật_Hay_Nhất_Birthday.mp3" type="audio/mpeg">
+</audio>
+
+
+<script>
+
+/* Birthday Message */
+
+let text = `ချစ်ရတဲ့ အမေ Nwe Nwe ❤️
+
+ဒီနေ့လို အမေရဲ့ မွေးနေ့လေးမှာ
+ပျော်ရွှင်ခြင်းတွေနဲ့ ပြည့်စုံပါစေလို့
+ဆုမွန်ကောင်းတောင်းပေးလိုက်ပါတယ်။
+
+အမေ အမြဲတမ်း စိတ်ချမ်းသာ ကိုယ်ကျန်းမာပြီး
+လိုအင်ဆန္ဒအားလုံးလည်း ပြည့်ဝပါစေ။
+
+ဘဝမှာ ကြုံတွေ့ရတဲ့ နေ့ရက်တိုင်းဟာ
+ပျော်ရွှင်စရာတွေနဲ့ ပြည့်နှက်နေပါစေ။
+
+အမေရဲ့ အပြုံးလေးတွေ အမြဲတမ်း မပျောက်ကွယ်ဘဲ
+စိတ်ညစ်စရာတွေ ကင်းဝေးပြီး
+အေးချမ်းသာယာတဲ့ ဘဝလေးကို ပိုင်ဆိုင်နိုင်ပါစေ။
+
+အမေလိုချင်တဲ့ အရာအားလုံးလည်း
+တစ်နေ့နေ့မှာ အမှန်တကယ် ပြည့်စုံလာပါစေ။
+
+မွေးနေ့မှစပြီး နောင်နှစ်ပေါင်းများစွာတိုင်အောင်
+ကျန်းမာပျော်ရွှင်စွာ နေနိုင်ပါစေ အမေ။
+
+ပျော်ရွှင်စရာ မွေးနေ့လေး ဖြစ်ပါစေ။ ❤️🎂`;
+
+
+/* Open Gift */
+
+let opened = false;
+
+function openGift() {
+
+    if (opened) return;
+
+    opened = true;
+
+    document.getElementById("gift").style.display = "none";
+
+    document.getElementById("openText").style.display = "none";
+
+    document.getElementById("letter").style.display = "block";
+
+    document.getElementById("music").play().then(() => {
+        document.getElementById("musicBtn").textContent =
+            "⏸ သီချင်းရပ်ရန်";
+    }).catch(() => {
+        document.getElementById("musicBtn").textContent =
+            "🎵 သီချင်းဖွင့်ရန်";
+    });
+
+    typeLetter();
+
+    startSlideshow();
+
+    createFlowers();
+}
+
+
+/* Typing Message */
+
+let index = 0;
+
+function typeLetter() {
+
+    if (index < text.length) {
+
+        document.getElementById("message").textContent +=
+            text.charAt(index);
+
+        index++;
+
+        setTimeout(typeLetter, 65);
+
+    }
+
+}
+
+
+/* Ten Photos */
+
+let photos = [
+    "photo_2026-12-04_08-19-56.jpg",
+    "photo_2026-12-04_08-19-58.jpg",
+    "photo_2026-12-04_08-20-00.jpg",
+    "photo_2026-12-04_08-20-02.jpg",
+    "photo_2026-12-04_08-20-04.jpg",
+    "photo_2026-12-04_08-20-05.jpg",
+    "photo_2026-12-04_08-20-07.jpg",
+    "photo_2026-12-04_08-20-08.jpg",
+    "photo_2026-12-04_08-20-10.jpg",
+    "photo_2026-12-04_08-20-11.jpg",
+];
+
+let photoIndex = 0;
+let slideshowTimer = null;
+
+function showSlide() {
+
+    document.getElementById("slideshow").src =
+        photos[photoIndex];
+
+}
+
+function nextSlide() {
+
+    photoIndex++;
+
+    if (photoIndex >= photos.length) {
+        photoIndex = 0;
+    }
+
+    showSlide();
+
+}
+
+function previousSlide() {
+
+    photoIndex--;
+
+    if (photoIndex < 0) {
+        photoIndex = photos.length - 1;
+    }
+
+    showSlide();
+
+}
+
+
+/* Auto Slideshow */
+
+function startSlideshow() {
+
+    if (slideshowTimer) return;
+
+    slideshowTimer = setInterval(function() {
+
+        nextSlide();
+
+    }, 3000);
+
+}
+
+
+/* Falling Flowers */
+
+function createFlower() {
+
+    let flower = document.createElement("div");
+
+    flower.className = "flower";
+
+    let flowers = ["🌸", "🌷", "🌼", "💜", "🦋"];
+
+    flower.innerHTML =
+        flowers[Math.floor(Math.random() * flowers.length)];
+
+    flower.style.left = Math.random() * 100 + "vw";
+
+    flower.style.fontSize =
+        (Math.random() * 15 + 15) + "px";
+
+    flower.style.animationDuration =
+        (Math.random() * 4 + 3) + "s";
+
+    document.body.appendChild(flower);
+
+    setTimeout(function() {
+        flower.remove();
+    }, 7000);
+
+}
+
+function createFlowers() {
+
+    if (window.flowerTimer) return;
+
+    window.flowerTimer = setInterval(createFlower, 500);
+
+}
+
+
+/* Music Control */
+
+function toggleMusic() {
+
+    let music = document.getElementById("music");
+
+    let button = document.getElementById("musicBtn");
+
+    if (music.paused) {
+
+        music.play().then(() => {
+            button.textContent = "⏸ သီချင်းရပ်ရန်";
+        }).catch(() => {
+            button.textContent = "🎵 သီချင်းဖွင့်ရန်";
+        });
+
+    } else {
+
+        music.pause();
+
+        button.textContent = "🎵 သီချင်းဖွင့်ရန်";
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
